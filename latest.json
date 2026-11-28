@@ -1,10 +1,10 @@
 {
-  "versionCode": 210,
-  "versionName": "1.0.210",
+  "versionCode": 216,
+  "versionName": "1.0.216",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.210/rrfs-1.0.210.apk",
-  "sha256": "104915a53d957f7a7a5aec204d559d1fd966c6d81f2f4b6fb8f34bdfc0068472",
-  "sizeBytes": 23391213,
-  "notes": "App load form: show the invoice density beside the density checked; stock before / after decantation",
-  "publishedAt": "2026-11-28T14:43:49Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.216/rrfs-1.0.216.apk",
+  "sha256": "4083bc9024ce6cc61083c5c4fae5e658a8320700ed87f6d57a6b1c18bfd2c78a",
+  "sizeBytes": 23400705,
+  "notes": "App Bank Deposits sheet: side margins, \"how\" choices in rows of three, Save closer",
+  "publishedAt": "2026-11-28T15:59:47Z"
 }
