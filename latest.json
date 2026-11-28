@@ -1,10 +1,10 @@
 {
-  "versionCode": 216,
-  "versionName": "1.0.216",
+  "versionCode": 219,
+  "versionName": "1.0.219",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.216/rrfs-1.0.216.apk",
-  "sha256": "4083bc9024ce6cc61083c5c4fae5e658a8320700ed87f6d57a6b1c18bfd2c78a",
-  "sizeBytes": 23400705,
-  "notes": "App Bank Deposits sheet: side margins, \"how\" choices in rows of three, Save closer",
-  "publishedAt": "2026-11-28T15:59:47Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.219/rrfs-1.0.219.apk",
+  "sha256": "b53b58e4756baeb9d9063a456728850310a42131dbcc970b005a8549054ddb5e",
+  "sizeBytes": 23404777,
+  "notes": "Bank Deposits: more than given can reach the bank; the extra is money to give back to the person until it is recorded given back (website, app, sheet)",
+  "publishedAt": "2026-11-28T16:39:14Z"
 }
