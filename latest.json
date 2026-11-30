@@ -1,10 +1,10 @@
 {
-  "versionCode": 220,
-  "versionName": "1.0.220",
+  "versionCode": 223,
+  "versionName": "1.0.223",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.220/rrfs-1.0.220.apk",
-  "sha256": "0ed1bd380aed623ab8c34db11acd89d6baaa9604232db40e116229acdc99341d",
-  "sizeBytes": 23412025,
-  "notes": "Salesmen: khata page (every entry with running balance), account newest first, and Money received on the website and in the owner's app",
-  "publishedAt": "2026-11-30T07:44:01Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.223/rrfs-1.0.223.apk",
+  "sha256": "2600ab9c4c81a1c99e7fd52bc8a8007f2d33dea00896fb8e39c37e1411a76e2f",
+  "sizeBytes": 23422837,
+  "notes": "ATM Record redesigned (header, navy month summary with progress, filter chips, one card per day), and payments added by hand can be deleted (website and app; Shift Entry rows cannot)",
+  "publishedAt": "2026-11-30T09:43:16Z"
 }
