@@ -1,10 +1,10 @@
 {
-  "versionCode": 223,
-  "versionName": "1.0.223",
+  "versionCode": 224,
+  "versionName": "1.0.224",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.223/rrfs-1.0.223.apk",
-  "sha256": "2600ab9c4c81a1c99e7fd52bc8a8007f2d33dea00896fb8e39c37e1411a76e2f",
-  "sizeBytes": 23422837,
-  "notes": "ATM Record redesigned (header, navy month summary with progress, filter chips, one card per day), and payments added by hand can be deleted (website and app; Shift Entry rows cannot)",
-  "publishedAt": "2026-11-30T09:43:16Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.224/rrfs-1.0.224.apk",
+  "sha256": "d3fcf061bd3911769f78e22fd5a18d770e8cd69680affe86c6564c5554e291f1",
+  "sizeBytes": 23664177,
+  "notes": "App: every website page in the app (Invoices, Rent, Capital, Team & Access, Google Sheets) with server adapters and profile access; Needs attention as a moving strip at the top of Home; screens keep clear of the phone's buttons; equal-width choices and buttons, form margins, Rent and invoice layout fixes",
+  "publishedAt": "2026-11-30T16:56:47Z"
 }
