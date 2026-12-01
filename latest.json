@@ -1,10 +1,10 @@
 {
-  "versionCode": 224,
-  "versionName": "1.0.224",
+  "versionCode": 225,
+  "versionName": "1.0.225",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.224/rrfs-1.0.224.apk",
-  "sha256": "d3fcf061bd3911769f78e22fd5a18d770e8cd69680affe86c6564c5554e291f1",
-  "sizeBytes": 23664177,
-  "notes": "App: every website page in the app (Invoices, Rent, Capital, Team & Access, Google Sheets) with server adapters and profile access; Needs attention as a moving strip at the top of Home; screens keep clear of the phone's buttons; equal-width choices and buttons, form margins, Rent and invoice layout fixes",
-  "publishedAt": "2026-11-30T16:56:47Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.225/rrfs-1.0.225.apk",
+  "sha256": "60cafb1638a64b041199094aa7f220de934747f6d5f93d5406a4e521d63dc9c4",
+  "sizeBytes": 23665705,
+  "notes": "App: Home tiles carry money - HPCL balance (red when negative), ATM money to verify (smaller text), Expenses month total; a dead session always lands on the login page",
+  "publishedAt": "2026-12-01T06:49:35Z"
 }
