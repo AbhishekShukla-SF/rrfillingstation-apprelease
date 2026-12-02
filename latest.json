@@ -1,10 +1,10 @@
 {
-  "versionCode": 228,
-  "versionName": "1.0.228",
+  "versionCode": 229,
+  "versionName": "1.0.229",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.228/rrfs-1.0.228.apk",
-  "sha256": "86530f3a953b957cdcdf04f6f8b666f1efbbaaca5d95ab4342ca7351f43f8950",
-  "sizeBytes": 23692157,
-  "notes": "App Expenses: one line This month / Last month / More - More lists Today, Last 7 days, All time (month by month) and every month; older pump expenses come from the sheet, owner records read only",
-  "publishedAt": "2026-12-02T16:14:51Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.229/rrfs-1.0.229.apk",
+  "sha256": "ddb7afd6c1a22c169a6ba209ede77a5b53d568a14ff2dae74fcff77b2f2a4df9",
+  "sizeBytes": 23843012,
+  "notes": "Loads: read the HPCL invoice from a photo (Google Vision) - New load asks Take photo or Fill by hand on the website and app; fills invoice, chambers (MS from chamber 1 first), depot dip and the other invoice details; photo never stored; new details go to the Load Manager sheet",
+  "publishedAt": "2026-12-02T18:07:28Z"
 }
