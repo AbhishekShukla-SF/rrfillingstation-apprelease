@@ -1,10 +1,10 @@
 {
-  "versionCode": 226,
-  "versionName": "1.0.226",
+  "versionCode": 227,
+  "versionName": "1.0.227",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.226/rrfs-1.0.226.apk",
-  "sha256": "cf23049477bd41463eabe3de8feec13a20e34b8c6d4d78cb3f4cce79b1b389e5",
-  "sizeBytes": 23687269,
-  "notes": "App khata pages and Load density at 15 C with Copy chambers\n\n- App: ruled khata page (oldest first, Debit / Credit / running balance, Total line = balance now) shared by\n  Trade Credit (new Khata choice), Salesman khata, Debt, HPCL and Pocket (Entries / Khata switch)\n- App: Trade Credit customer links (PDF, Give to salesman) on one line\n- Loads (website, app, server, sheet): chamber density in three parts - density checked, temperature and\n  density at 15 C (filled from ASTM 53B, editable to the density book's number); the invoice check uses the\n  15 C density, older loads keep their single density; sheet tab gets Temperature and Density at 15 C\n- Loads: Copy chambers asks how many MS / HSD chambers and copies the last chamber of each fuel",
-  "publishedAt": "2026-12-02T14:15:20Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.227/rrfs-1.0.227.apk",
+  "sha256": "7f1665f13e0b9cf481a855c7699a457814b79e37a927ce68445eeb7dae3af251",
+  "sizeBytes": 23689745,
+  "notes": "Load: our pump density after unloading in three parts (checked, temperature, at 15 C) on the website, app, review, report and sheet",
+  "publishedAt": "2026-12-02T15:43:37Z"
 }
