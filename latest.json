@@ -1,10 +1,10 @@
 {
-  "versionCode": 227,
-  "versionName": "1.0.227",
+  "versionCode": 228,
+  "versionName": "1.0.228",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.227/rrfs-1.0.227.apk",
-  "sha256": "7f1665f13e0b9cf481a855c7699a457814b79e37a927ce68445eeb7dae3af251",
-  "sizeBytes": 23689745,
-  "notes": "Load: our pump density after unloading in three parts (checked, temperature, at 15 C) on the website, app, review, report and sheet",
-  "publishedAt": "2026-12-02T15:43:37Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.228/rrfs-1.0.228.apk",
+  "sha256": "86530f3a953b957cdcdf04f6f8b666f1efbbaaca5d95ab4342ca7351f43f8950",
+  "sizeBytes": 23692157,
+  "notes": "App Expenses: one line This month / Last month / More - More lists Today, Last 7 days, All time (month by month) and every month; older pump expenses come from the sheet, owner records read only",
+  "publishedAt": "2026-12-02T16:14:51Z"
 }
