@@ -1,10 +1,10 @@
 {
-  "versionCode": 229,
-  "versionName": "1.0.229",
+  "versionCode": 230,
+  "versionName": "1.0.230",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.229/rrfs-1.0.229.apk",
-  "sha256": "ddb7afd6c1a22c169a6ba209ede77a5b53d568a14ff2dae74fcff77b2f2a4df9",
-  "sizeBytes": 23843012,
-  "notes": "Loads: read the HPCL invoice from a photo (Google Vision) - New load asks Take photo or Fill by hand on the website and app; fills invoice, chambers (MS from chamber 1 first), depot dip and the other invoice details; photo never stored; new details go to the Load Manager sheet",
-  "publishedAt": "2026-12-02T18:07:28Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.230/rrfs-1.0.230.apk",
+  "sha256": "8a1258b2aae097334fabeb24da40334e2f957c093c56676c228a5c6f70f751ea",
+  "sizeBytes": 26310186,
+  "notes": "App: voice entry (microphone on note boxes, Speak the entry on Pocket, Expenses and Trade credit, 59 minutes a month), app switches (Firebase Remote Config), crash reports (Crashlytics), and one-time What's new walkthroughs (invoice photo, voice, Expenses any month)",
+  "publishedAt": "2026-12-02T19:34:35Z"
 }
