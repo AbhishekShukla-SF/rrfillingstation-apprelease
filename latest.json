@@ -1,10 +1,10 @@
 {
-  "versionCode": 233,
-  "versionName": "1.0.233",
+  "versionCode": 235,
+  "versionName": "1.0.235",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.233/rrfs-1.0.233.apk",
-  "sha256": "da766a6e0bdc1e2ff632d15960ebfaa6bc4deb88f085581636cba3bfd73b3fa8",
-  "sizeBytes": 26323810,
-  "notes": "App Rent: one tenant can take several rooms (switch on the other rooms at move in or in Edit tenant and lease; a room taken together shows its main room), What's new tour",
-  "publishedAt": "2026-12-04T15:26:29Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.235/rrfs-1.0.235.apk",
+  "sha256": "c144c41d882c5fda2c148a7c438311dcec718c6467ff47abbacc865c1ca5e17e",
+  "sizeBytes": 26330818,
+  "notes": "Rent: full history read live from the Google Sheet (website + app)",
+  "publishedAt": "2026-12-08T12:12:36Z"
 }
