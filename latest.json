@@ -1,10 +1,10 @@
 {
-  "versionCode": 235,
-  "versionName": "1.0.235",
+  "versionCode": 236,
+  "versionName": "1.0.236",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.235/rrfs-1.0.235.apk",
-  "sha256": "c144c41d882c5fda2c148a7c438311dcec718c6467ff47abbacc865c1ca5e17e",
-  "sizeBytes": 26330818,
-  "notes": "Rent: full history read live from the Google Sheet (website + app)",
-  "publishedAt": "2026-12-08T12:12:36Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.236/rrfs-1.0.236.apk",
+  "sha256": "ac745691b53c96a8c4736d36c4800f978dd4c79fcf936e90003fbccb1c7be5dd",
+  "sizeBytes": 26331206,
+  "notes": "Salary advance counts as a pump expense by itself (no duplicate entry)",
+  "publishedAt": "2026-12-08T13:58:24Z"
 }
