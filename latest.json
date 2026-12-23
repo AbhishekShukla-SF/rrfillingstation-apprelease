@@ -1,10 +1,10 @@
 {
-  "versionCode": 243,
-  "versionName": "1.0.243",
+  "versionCode": 244,
+  "versionName": "1.0.244",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.243/rrfs-1.0.243.apk",
-  "sha256": "ddc754bd9c9e98006081df69030bd46ca7c92402c498ece17d251e0776873b8b",
-  "sizeBytes": 26341194,
-  "notes": "Locked shift messages: no mention of who can reopen it (owner 2026-12-23)",
-  "publishedAt": "2026-12-23T06:52:39Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.244/rrfs-1.0.244.apk",
+  "sha256": "b1d074370a7efc3c346f0d2010ffdaf0a27a0c348e317eae605703ef50545812",
+  "sizeBytes": 26374598,
+  "notes": "App: Indents screen (planner card, sale forecast, planned indents, every indent with approved / cancelled / withdrawn / place again), once-a-day indent question after the stock question, day note on Shift, Indents tile on Home, What's new tours",
+  "publishedAt": "2026-12-23T12:10:44Z"
 }
