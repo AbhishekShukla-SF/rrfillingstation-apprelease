@@ -1,10 +1,10 @@
 {
-  "versionCode": 244,
-  "versionName": "1.0.244",
+  "versionCode": 257,
+  "versionName": "1.0.257",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.244/rrfs-1.0.244.apk",
-  "sha256": "b1d074370a7efc3c346f0d2010ffdaf0a27a0c348e317eae605703ef50545812",
-  "sizeBytes": 26374598,
-  "notes": "App: Indents screen (planner card, sale forecast, planned indents, every indent with approved / cancelled / withdrawn / place again), once-a-day indent question after the stock question, day note on Shift, Indents tile on Home, What's new tours",
-  "publishedAt": "2026-12-23T12:10:44Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.257/rrfs-1.0.257.apk",
+  "sha256": "33881dd1e77b6546c739cfafc0cfe51460dba87d1f1ffbf05bc2f3ee15f5cd96",
+  "sizeBytes": 26757678,
+  "notes": "Sync status: the app's dot understands the server's waiting / retry states (a waiting sync showed red 'Not updated') and shows Last finished in India time; the website line refreshes as soon as its browser tab is back in front",
+  "publishedAt": "2026-12-23T14:39:36Z"
 }
