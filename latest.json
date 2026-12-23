@@ -1,10 +1,10 @@
 {
-  "versionCode": 241,
-  "versionName": "1.0.241",
+  "versionCode": 243,
+  "versionName": "1.0.243",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.241/rrfs-1.0.241.apk",
-  "sha256": "91a9068dd790879e82180e90ce423d115d27c08b709776de51c544e140a7b863",
-  "sizeBytes": 26339798,
-  "notes": "Trade Credit: Recent credit order for the customer list (website + app) and the order of a customer's PDF (newest / oldest / biggest / smallest), What's new tours",
-  "publishedAt": "2026-12-17T13:01:04Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.243/rrfs-1.0.243.apk",
+  "sha256": "ddc754bd9c9e98006081df69030bd46ca7c92402c498ece17d251e0776873b8b",
+  "sizeBytes": 26341194,
+  "notes": "Locked shift messages: no mention of who can reopen it (owner 2026-12-23)",
+  "publishedAt": "2026-12-23T06:52:39Z"
 }
