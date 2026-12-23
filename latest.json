@@ -1,10 +1,10 @@
 {
-  "versionCode": 257,
-  "versionName": "1.0.257",
+  "versionCode": 264,
+  "versionName": "1.0.264",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.257/rrfs-1.0.257.apk",
-  "sha256": "33881dd1e77b6546c739cfafc0cfe51460dba87d1f1ffbf05bc2f3ee15f5cd96",
-  "sizeBytes": 26757678,
-  "notes": "Sync status: the app's dot understands the server's waiting / retry states (a waiting sync showed red 'Not updated') and shows Last finished in India time; the website line refreshes as soon as its browser tab is back in front",
-  "publishedAt": "2026-12-23T14:39:36Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.264/rrfs-1.0.264.apk",
+  "sha256": "9fab0987d4b9a53d1597ba068d7356c7ea78327f7bce913b769b432d8bd175a7",
+  "sizeBytes": 27462706,
+  "notes": "App: the empty-page picture is now a looping paper-and-magnifier (free LottieFiles 'No History') instead of the still brown box; page-bar animations on Salesmen, Debt, Rent, Capital, Team & Access and Google Sheets (free LottieFiles, Lottie Simple License); What's new notes",
+  "publishedAt": "2026-12-23T20:42:32Z"
 }
