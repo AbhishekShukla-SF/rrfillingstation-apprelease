@@ -1,10 +1,10 @@
 {
-  "versionCode": 272,
-  "versionName": "1.0.272",
+  "versionCode": 276,
+  "versionName": "1.0.276",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.272/rrfs-1.0.272.apk",
-  "sha256": "9ebd4cd07d0ee4eec6fced0fc30e1c11ecaaa7a4ad3d69f153f363ea074766f0",
-  "sizeBytes": 28222028,
-  "notes": "App Coco: stroke her with a finger to pet her - red hearts float up while the finger moves (she stops, sits and closes her eyes); a quick tap still opens Ask Coco; hearts now float and fade instead of standing still",
-  "publishedAt": "2026-12-24T08:05:01Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.276/rrfs-1.0.276.apk",
+  "sha256": "9ee392b3d1d759ffc7a86ac3059e81a2555d612ab05c880f5b46e1f3bcaca30b",
+  "sizeBytes": 28222188,
+  "notes": "App Coco: while she sits on a card/tab she now glides with the scroll (eases to the element's position, tracked every 100ms) instead of jumping in 300ms steps",
+  "publishedAt": "2026-12-24T11:10:44Z"
 }
