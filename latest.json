@@ -1,10 +1,10 @@
 {
-  "versionCode": 268,
-  "versionName": "1.0.268",
+  "versionCode": 269,
+  "versionName": "1.0.269",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.268/rrfs-1.0.268.apk",
-  "sha256": "9f5cd78fbe20d91b8140b96a8d694040052696635e21fc163ef5644948697437",
-  "sizeBytes": 27467326,
-  "notes": "App: the morning tank stock question shows both tanks - they start at yesterday's closing and fill or empty as the litres are typed (saved tank size for admins, 16,000 / 35,000 L for staff); fewer litre marks on the short tank; What's new note",
-  "publishedAt": "2026-12-24T04:47:28Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.269/rrfs-1.0.269.apk",
+  "sha256": "a56cec5d0ad0db62bb01faaa40edc4826ef9773364a3e86578e489d419f84d63",
+  "sizeBytes": 27465398,
+  "notes": "App Loads: full-width road, the tanker drives in from the left to the middle and eases left and right (lane dashes slide, drives off from where it is); What's new note",
+  "publishedAt": "2026-12-24T05:26:24Z"
 }
