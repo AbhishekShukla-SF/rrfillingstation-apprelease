@@ -1,10 +1,10 @@
 {
-  "versionCode": 270,
-  "versionName": "1.0.270",
+  "versionCode": 272,
+  "versionName": "1.0.272",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.270/rrfs-1.0.270.apk",
-  "sha256": "c5a7c4275ed314bb64788f7bfca4a8f7ca17a868c78129409068b76e2fb5b32a",
-  "sizeBytes": 27620003,
-  "notes": "App: Coco the cat lives in the app too - the website's drawing (cocoArt.ts, same file content) in a see-through web view (react-native-webview), moved by Reanimated: calm walk with a final hop, sits / washes / yawns / eats / naps on cards, buttons and Home tiles (useCocoSpot), rides along while the page moves, sleeps after 45 s without a touch, strolls to a tap only now and then; tap her: owner gets Ask Coco (same 35 questions, thinking dots, answer sheet; REST RrfsApiCoco -> CocoController, profile access), staff a purr and a heart; Settings switch hides her on the phone; What's new on Home",
-  "publishedAt": "2026-12-24T07:01:34Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.272/rrfs-1.0.272.apk",
+  "sha256": "9ebd4cd07d0ee4eec6fced0fc30e1c11ecaaa7a4ad3d69f153f363ea074766f0",
+  "sizeBytes": 28222028,
+  "notes": "App Coco: stroke her with a finger to pet her - red hearts float up while the finger moves (she stops, sits and closes her eyes); a quick tap still opens Ask Coco; hearts now float and fade instead of standing still",
+  "publishedAt": "2026-12-24T08:05:01Z"
 }
