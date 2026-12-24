@@ -1,10 +1,10 @@
 {
-  "versionCode": 280,
-  "versionName": "1.0.280",
+  "versionCode": 282,
+  "versionName": "1.0.282",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.280/rrfs-1.0.280.apk",
-  "sha256": "a061b2258beb033f50509d290e515a9f3cba012e9c3ee050eb64aa1dab4158ea",
-  "sizeBytes": 28270828,
-  "notes": "Coco festival costumes: a full dress, not just a hat (Santa coat, Holi colours, Diwali drape)\n\nOwner 2026-12-24 wanted a proper festival dress, not only headwear. Added a body half to\neach costume (outfitBody), drawn over her fur and under the head so it travels with the pose:\n\n- Christmas: red Santa coat with a white placket and fur hem, a black belt and gold buckle\n  (with the Santa hat).\n- Holi: bright colour splashes across her body (with the colour band + face dabs).\n- Diwali / Dussehra: a marigold drape across her body (with the neck garland).\n- Republic / Independence Day: a tricolour sash.\n- New Year / Coco's day: a bow tie and confetti.\n\nCovers the sit / groom / yawn poses (one body system) and the walk / eat poses (the other).\nVerified the Santa suit and the party costume render correctly on the phone.\nWebsite cocoArt.js kept identical to the app's cocoArt.ts.",
-  "publishedAt": "2026-12-24T12:23:19Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.282/rrfs-1.0.282.apk",
+  "sha256": "d13a5b3213b76b6ec8cd53000d1becdeef3a28e931fdbf244a16d8d3506cddd4",
+  "sizeBytes": 28263596,
+  "notes": "Coco: add her birthday (8 Feb) — party outfit + greeting\n\nHer birthday joins her \"joined the pump\" day (24 Dec) in the built-in table\n(it is not a public holiday), so she dresses up and wishes herself on 8 Feb.",
+  "publishedAt": "2026-12-24T16:44:59Z"
 }
