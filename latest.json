@@ -1,10 +1,10 @@
 {
-  "versionCode": 264,
-  "versionName": "1.0.264",
+  "versionCode": 268,
+  "versionName": "1.0.268",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.264/rrfs-1.0.264.apk",
-  "sha256": "9fab0987d4b9a53d1597ba068d7356c7ea78327f7bce913b769b432d8bd175a7",
-  "sizeBytes": 27462706,
-  "notes": "App: the empty-page picture is now a looping paper-and-magnifier (free LottieFiles 'No History') instead of the still brown box; page-bar animations on Salesmen, Debt, Rent, Capital, Team & Access and Google Sheets (free LottieFiles, Lottie Simple License); What's new notes",
-  "publishedAt": "2026-12-23T20:42:32Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.268/rrfs-1.0.268.apk",
+  "sha256": "9f5cd78fbe20d91b8140b96a8d694040052696635e21fc163ef5644948697437",
+  "sizeBytes": 27467326,
+  "notes": "App: the morning tank stock question shows both tanks - they start at yesterday's closing and fill or empty as the litres are typed (saved tank size for admins, 16,000 / 35,000 L for staff); fewer litre marks on the short tank; What's new note",
+  "publishedAt": "2026-12-24T04:47:28Z"
 }
