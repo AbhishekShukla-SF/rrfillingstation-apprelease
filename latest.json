@@ -1,10 +1,10 @@
 {
-  "versionCode": 282,
-  "versionName": "1.0.282",
+  "versionCode": 283,
+  "versionName": "1.0.283",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.282/rrfs-1.0.282.apk",
-  "sha256": "d13a5b3213b76b6ec8cd53000d1becdeef3a28e931fdbf244a16d8d3506cddd4",
-  "sizeBytes": 28263596,
-  "notes": "Coco: add her birthday (8 Feb) — party outfit + greeting\n\nHer birthday joins her \"joined the pump\" day (24 Dec) in the built-in table\n(it is not a public holiday), so she dresses up and wishes herself on 8 Feb.",
-  "publishedAt": "2026-12-24T16:44:59Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.283/rrfs-1.0.283.apk",
+  "sha256": "30b63e013624495dc9a3556eb16112d774521b761bbad51a258fe63c308baaa8",
+  "sizeBytes": 28277220,
+  "notes": "HPCL History viewer in the app (C, app) + REST endpoint\n\nNew /rrfs/v1/hpclhistory endpoint (RrfsApiHpclHistory -> HpclHistoryView,\nadmin only) and an \"HPCL History\" app screen: pick a view (indents,\ninvoices, fuel loads, payments, statement, daily sales, prices, area),\nsearch, scroll the read-only table. Opened from a card on the Google\nSheets screen; one-time tour hpcl-history-2026-12. Type-checked clean.\n\n(Separate endpoint so the existing /history Sales-History REST class is\nuntouched.)",
+  "publishedAt": "2026-12-25T15:08:33Z"
 }
