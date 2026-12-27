@@ -1,10 +1,10 @@
 {
-  "versionCode": 283,
-  "versionName": "1.0.283",
+  "versionCode": 284,
+  "versionName": "1.0.284",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.283/rrfs-1.0.283.apk",
-  "sha256": "30b63e013624495dc9a3556eb16112d774521b761bbad51a258fe63c308baaa8",
-  "sizeBytes": 28277220,
-  "notes": "HPCL History viewer in the app (C, app) + REST endpoint\n\nNew /rrfs/v1/hpclhistory endpoint (RrfsApiHpclHistory -> HpclHistoryView,\nadmin only) and an \"HPCL History\" app screen: pick a view (indents,\ninvoices, fuel loads, payments, statement, daily sales, prices, area),\nsearch, scroll the read-only table. Opened from a card on the Google\nSheets screen; one-time tour hpcl-history-2026-12. Type-checked clean.\n\n(Separate endpoint so the existing /history Sales-History REST class is\nuntouched.)",
-  "publishedAt": "2026-12-25T15:08:33Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.284/rrfs-1.0.284.apk",
+  "sha256": "e9046e76163fda046e8e2a04d0d4d68846f11f809250bec7e4706339a9de59d5",
+  "sizeBytes": 28271500,
+  "notes": "Refresh the indent plan after the morning entries and notify when its day moves\n\n- IndentPlanJob makes the saved plan (Forecast sheet tab) again about 2 minutes after a shift, stock or load save\n- Admins get a notification when the next indent's day moved, once yesterday is submitted and today's stock is in\n- Fix the same wrong indent repeating at the end of the 60-day plan\n- Tours on the Indents pages; the app opens Indents from the notification",
+  "publishedAt": "2026-12-27T08:22:20Z"
 }
