@@ -1,10 +1,10 @@
 {
-  "versionCode": 293,
-  "versionName": "1.0.293",
+  "versionCode": 296,
+  "versionName": "1.0.296",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.293/rrfs-1.0.293.apk",
-  "sha256": "cff4fcb71789a3f3db57e5dce9a8bb66d3698737419bd5af40f44eb5dfcacd05",
-  "sizeBytes": 28322796,
-  "notes": "Keep finished tanker loads and fully paid attendance months only in Google Sheets, and let them be opened, corrected and deleted",
-  "publishedAt": "2026-12-27T15:36:38Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.296/rrfs-1.0.296.apk",
+  "sha256": "58672dd61c286654593ffbf793d60f47eb52b976819f0a4bdd1cf129da86f773",
+  "sizeBytes": 28329456,
+  "notes": "Keep finished bank deposit months and debt entries older than a week only in Google Sheets, and let them be opened, changed and deleted",
+  "publishedAt": "2026-12-27T16:44:18Z"
 }
