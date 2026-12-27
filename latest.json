@@ -1,10 +1,10 @@
 {
-  "versionCode": 286,
-  "versionName": "1.0.286",
+  "versionCode": 287,
+  "versionName": "1.0.287",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.286/rrfs-1.0.286.apk",
-  "sha256": "103e807aa5d4007a1160e3ba3ed773c7d0dfb2a56de48d1dc7b764804b4d39d9",
-  "sizeBytes": 28148604,
-  "notes": "Add a paw in the app headers that hides or shows Coco with one tap\n\n- Same switch as Settings, on the main tabs and every inner page; the way to a power + volume screenshot without her\n- Showing her by hand ends the time away after a screenshot; the hint after a screenshot now points at the paw",
-  "publishedAt": "2026-12-27T10:19:54Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.287/rrfs-1.0.287.apk",
+  "sha256": "1189f46b7107f49690a0c5394f05df0d85bdb98bc2897a356f1a36d2ae274cb1",
+  "sizeBytes": 28159516,
+  "notes": "Make the bell a real notifications page and move the Google Sheets dot to Settings\n\n- Bell: what is to be done now plus every notification of the last 30 days; the badge counts only new ones\n- New notifications: rent bills made, place the indent today, attendance not marked and shift not finished (20:00)\n- Each notification is also a line in the Log sheet tab Notifications\n- Settings shows the Google Sheets status; the gear gets a red mark only when the sync failed",
+  "publishedAt": "2026-12-27T11:23:31Z"
 }
