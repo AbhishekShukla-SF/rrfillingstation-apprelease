@@ -1,10 +1,10 @@
 {
-  "versionCode": 285,
-  "versionName": "1.0.285",
+  "versionCode": 286,
+  "versionName": "1.0.286",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.285/rrfs-1.0.285.apk",
-  "sha256": "9dd6405c6666b57e751b029e8f354ea4b87b71dbbd34b0a18e1232719fd5402f",
-  "sizeBytes": 28148844,
-  "notes": "Add Coco's daily fuel report, keep her out of screenshots, clean app start\n\n- Today's fuel report (app and website, English / Hindi): a full page once a day, after this morning's stock of\n  both tanks is in, says when to place the next indent, why, and what to do. Coco brings it.\n- Coco hides around screenshots; after a screenshot is detected she stays away for a while\n- The app opens straight on RRFS: Expo's placeholder start picture is gone\n- What's new bubbles stay on the part they point at when the page moves",
-  "publishedAt": "2026-12-27T09:24:21Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.286/rrfs-1.0.286.apk",
+  "sha256": "103e807aa5d4007a1160e3ba3ed773c7d0dfb2a56de48d1dc7b764804b4d39d9",
+  "sizeBytes": 28148604,
+  "notes": "Add a paw in the app headers that hides or shows Coco with one tap\n\n- Same switch as Settings, on the main tabs and every inner page; the way to a power + volume screenshot without her\n- Showing her by hand ends the time away after a screenshot; the hint after a screenshot now points at the paw",
+  "publishedAt": "2026-12-27T10:19:54Z"
 }
