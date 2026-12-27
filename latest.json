@@ -1,10 +1,10 @@
 {
-  "versionCode": 287,
-  "versionName": "1.0.287",
+  "versionCode": 288,
+  "versionName": "1.0.288",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.287/rrfs-1.0.287.apk",
-  "sha256": "1189f46b7107f49690a0c5394f05df0d85bdb98bc2897a356f1a36d2ae274cb1",
-  "sizeBytes": 28159516,
-  "notes": "Make the bell a real notifications page and move the Google Sheets dot to Settings\n\n- Bell: what is to be done now plus every notification of the last 30 days; the badge counts only new ones\n- New notifications: rent bills made, place the indent today, attendance not marked and shift not finished (20:00)\n- Each notification is also a line in the Log sheet tab Notifications\n- Settings shows the Google Sheets status; the gear gets a red mark only when the sync failed",
-  "publishedAt": "2026-12-27T11:23:31Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.288/rrfs-1.0.288.apk",
+  "sha256": "5d67c4aa84859b66ad62c86cb0366f39994dba1b9606782450de57c2e35651ca",
+  "sizeBytes": 28164640,
+  "notes": "Add \"Edit this shift\": bring a closed day back from Google Sheets, correct it, and return it at night\n\nAlso order the Capital fuel rate by reading date, and add the design for keeping all other data in Google Sheets.",
+  "publishedAt": "2026-12-27T12:40:30Z"
 }
