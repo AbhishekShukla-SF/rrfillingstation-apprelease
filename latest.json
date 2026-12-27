@@ -1,10 +1,10 @@
 {
-  "versionCode": 284,
-  "versionName": "1.0.284",
+  "versionCode": 285,
+  "versionName": "1.0.285",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.284/rrfs-1.0.284.apk",
-  "sha256": "e9046e76163fda046e8e2a04d0d4d68846f11f809250bec7e4706339a9de59d5",
-  "sizeBytes": 28271500,
-  "notes": "Refresh the indent plan after the morning entries and notify when its day moves\n\n- IndentPlanJob makes the saved plan (Forecast sheet tab) again about 2 minutes after a shift, stock or load save\n- Admins get a notification when the next indent's day moved, once yesterday is submitted and today's stock is in\n- Fix the same wrong indent repeating at the end of the 60-day plan\n- Tours on the Indents pages; the app opens Indents from the notification",
-  "publishedAt": "2026-12-27T08:22:20Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.285/rrfs-1.0.285.apk",
+  "sha256": "9dd6405c6666b57e751b029e8f354ea4b87b71dbbd34b0a18e1232719fd5402f",
+  "sizeBytes": 28148844,
+  "notes": "Add Coco's daily fuel report, keep her out of screenshots, clean app start\n\n- Today's fuel report (app and website, English / Hindi): a full page once a day, after this morning's stock of\n  both tanks is in, says when to place the next indent, why, and what to do. Coco brings it.\n- Coco hides around screenshots; after a screenshot is detected she stays away for a while\n- The app opens straight on RRFS: Expo's placeholder start picture is gone\n- What's new bubbles stay on the part they point at when the page moves",
+  "publishedAt": "2026-12-27T09:24:21Z"
 }
