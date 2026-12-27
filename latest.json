@@ -1,10 +1,10 @@
 {
-  "versionCode": 289,
-  "versionName": "1.0.289",
+  "versionCode": 290,
+  "versionName": "1.0.290",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.289/rrfs-1.0.289.apk",
-  "sha256": "ce1f3fd451a3228504b26cbebdae989bc2c320c9de6dc38a85b7ad94eb8c4f1f",
-  "sizeBytes": 28161620,
-  "notes": "Keep trade credit older than a week only in Google Sheets and let any old entry be corrected\n\nEntries older than 7 days, paid or unpaid, are written complete to the hidden tab\n\"Closed Credit\", read back and then removed from Salesforce every night. Unpaid ones stay\npacked on the customer, so balances and alerts do not wait for Google. Editing or deleting\nan old entry brings it back for the day.",
-  "publishedAt": "2026-12-27T13:46:39Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.290/rrfs-1.0.290.apk",
+  "sha256": "23ee743ded1c388b11639e55d230b3be7d043d1bc57c3c7bafb96b4cd50a5cbb",
+  "sizeBytes": 28164648,
+  "notes": "Edit or delete the draft of a reopened shift, lock it again after either, and keep Pocket days older than a week only in Google Sheets",
+  "publishedAt": "2026-12-27T14:21:21Z"
 }
