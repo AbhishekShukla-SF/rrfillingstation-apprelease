@@ -1,10 +1,10 @@
 {
-  "versionCode": 297,
-  "versionName": "1.0.297",
+  "versionCode": 299,
+  "versionName": "1.0.299",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.297/rrfs-1.0.297.apk",
-  "sha256": "9203446678b44b19a5f340cd98f80ca1e99030eaf7a8847872f91e38d3d1c3e2",
-  "sizeBytes": 28471486,
-  "notes": "Add a nightly backup of all Google Sheets, app speed monitoring and reports of unexpected app errors",
-  "publishedAt": "2026-12-27T17:40:44Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.299/rrfs-1.0.299.apk",
+  "sha256": "bd228a63d0ab92964ac02eeac968f39519a7dccc05a52ad463d845cc637a35f6",
+  "sizeBytes": 28471318,
+  "notes": "Remove the tank gauges from Sales History too (website + app)\n\nOwner 2026-12-28: take the tank stock (tank-pair gauges) off Sales\nHistory as well, matching the Shift page. Removed from the website\nshiftHistory page and the app history screen. The TankPair component is\nnow unused but kept in place.",
+  "publishedAt": "2026-12-28T08:54:11Z"
 }
