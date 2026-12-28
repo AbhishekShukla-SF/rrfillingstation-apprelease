@@ -1,10 +1,10 @@
 {
-  "versionCode": 299,
-  "versionName": "1.0.299",
+  "versionCode": 300,
+  "versionName": "1.0.300",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.299/rrfs-1.0.299.apk",
-  "sha256": "bd228a63d0ab92964ac02eeac968f39519a7dccc05a52ad463d845cc637a35f6",
-  "sizeBytes": 28471318,
-  "notes": "Remove the tank gauges from Sales History too (website + app)\n\nOwner 2026-12-28: take the tank stock (tank-pair gauges) off Sales\nHistory as well, matching the Shift page. Removed from the website\nshiftHistory page and the app history screen. The TankPair component is\nnow unused but kept in place.",
-  "publishedAt": "2026-12-28T08:54:11Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.300/rrfs-1.0.300.apk",
+  "sha256": "c26abf8d7771bc96c40604af9721165bf99187972e21676fbaa8b64912c211dd",
+  "sizeBytes": 28470534,
+  "notes": "Add one-tap day-note tags with busy-season awareness (website + app)\n\nThe day note on Shift Entry now offers quick tags so the admin rarely\ntypes. \"Normal day\" is always first; the pump's busy-season tags show\nfor the right months (wheat harvesting in Mar/Apr, paddy transplanting\nin Jun/Jul, paddy harvesting + rice making in Nov/Dec), followed by\nFestival, Rain, Power cut, Road closed, Machine down. Tags toggle in\nthe note text and combine; free text still works. Shared logic in\nc/dayNoteTags and mobile/src/indent/dayNoteTags.ts (kept the same).\nOne-time tour day-note-tags-2026-12 on both.",
+  "publishedAt": "2026-12-28T10:54:35Z"
 }
