@@ -1,10 +1,10 @@
 {
-  "versionCode": 300,
-  "versionName": "1.0.300",
+  "versionCode": 301,
+  "versionName": "1.0.301",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.300/rrfs-1.0.300.apk",
-  "sha256": "c26abf8d7771bc96c40604af9721165bf99187972e21676fbaa8b64912c211dd",
-  "sizeBytes": 28470534,
-  "notes": "Add one-tap day-note tags with busy-season awareness (website + app)\n\nThe day note on Shift Entry now offers quick tags so the admin rarely\ntypes. \"Normal day\" is always first; the pump's busy-season tags show\nfor the right months (wheat harvesting in Mar/Apr, paddy transplanting\nin Jun/Jul, paddy harvesting + rice making in Nov/Dec), followed by\nFestival, Rain, Power cut, Road closed, Machine down. Tags toggle in\nthe note text and combine; free text still works. Shared logic in\nc/dayNoteTags and mobile/src/indent/dayNoteTags.ts (kept the same).\nOne-time tour day-note-tags-2026-12 on both.",
-  "publishedAt": "2026-12-28T10:54:35Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.301/rrfs-1.0.301.apk",
+  "sha256": "887af7f95480a0779843caeed31a34bc4d118ce74cef499f31b0daf871b1ae02",
+  "sizeBytes": 28469498,
+  "notes": "Keep Coco and her speech box inside the screen in the app, and let the box be tapped",
+  "publishedAt": "2026-12-29T07:36:58Z"
 }
