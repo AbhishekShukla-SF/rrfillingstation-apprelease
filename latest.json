@@ -1,10 +1,10 @@
 {
-  "versionCode": 304,
-  "versionName": "1.0.304",
+  "versionCode": 305,
+  "versionName": "1.0.305",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.304/rrfs-1.0.304.apk",
-  "sha256": "93bd65f483fa49a33fd863e976ac49327c1206c0315ce7718f68702ed082e795",
-  "sizeBytes": 28523978,
-  "notes": "Start every chamber of a new load with Dip OK on; staff switch it off when the dip is wrong",
-  "publishedAt": "2026-12-30T15:19:23Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.305/rrfs-1.0.305.apk",
+  "sha256": "76840595f10455660b664b18b7eeb6b0d96bb6839cb7954be3937ec4dbf37c5e",
+  "sizeBytes": 28524562,
+  "notes": "Add HPCL Check: admins approve or decline what HPCL's portal has and our HPCL book does not\n\nWebsite page and pop-up, app page, pop-up, Home tile, alert and a notification after every portal fetch.\nApprove adds the entry on HPCL's own day; only days after both balances last agreed are compared.\nHPCL fetch: stop with a clear message when the Excel or upload step fails.",
+  "publishedAt": "2026-12-30T16:24:08Z"
 }
