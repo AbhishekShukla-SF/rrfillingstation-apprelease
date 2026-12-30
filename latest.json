@@ -1,10 +1,10 @@
 {
-  "versionCode": 301,
-  "versionName": "1.0.301",
+  "versionCode": 304,
+  "versionName": "1.0.304",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.301/rrfs-1.0.301.apk",
-  "sha256": "887af7f95480a0779843caeed31a34bc4d118ce74cef499f31b0daf871b1ae02",
-  "sizeBytes": 28469498,
-  "notes": "Keep Coco and her speech box inside the screen in the app, and let the box be tapped",
-  "publishedAt": "2026-12-29T07:36:58Z"
+  "apkUrl": "https://github.com/AbhishekShukla-SF/rrfillingstation-apprelease/releases/download/v1.0.304/rrfs-1.0.304.apk",
+  "sha256": "93bd65f483fa49a33fd863e976ac49327c1206c0315ce7718f68702ed082e795",
+  "sizeBytes": 28523978,
+  "notes": "Start every chamber of a new load with Dip OK on; staff switch it off when the dip is wrong",
+  "publishedAt": "2026-12-30T15:19:23Z"
 }
